@@ -24,26 +24,17 @@ The main objectives of this project are to:
 
 ## Key Performance Indicators (KPIs)
 
-The project focuses on the following HR indicators:
+The dashboard highlights five main HR indicators:
 
-  -----------------------------------------------------------------------
-  KPI                                 Description
-  ----------------------------------- -----------------------------------
-  Total Employees                     Total number of employees
-                                      represented in the dataset.
+| KPI | Value |
+|---|---:|
+| Employee Count | 1,470 |
+| Attrition Count | 237 |
+| Attrition Rate | 16.12% |
+| Active Employees | 1,233 |
+| Average Age | 37 |
 
-  Active Employees                    Number of employees currently
-                                      classified as active in the
-                                      dataset.
-
-  Attrition Count                     Number of employees who left the
-                                      organisation.
-
-  Attrition Rate                      Proportion of employees who left
-                                      the organisation.
-
-  Average Age                         Average age of employees
-                                      represented in the dataset.
+*Note: These values correspond to the dashboard preview with the Education filter set to All. They may change when filters are applied.*
   -----------------------------------------------------------------------
 
 ## Dashboard Preview
@@ -54,44 +45,49 @@ The dashboard screenshot is available in the `Screenshots` folder.
 
 ## Dashboard Analysis
 
-The dashboard provides several perspectives for exploring the HR
-dataset:
+The dashboard provides several perspectives for exploring HR data:
 
 ### 1. Workforce Overview
 
-Provides an overall view of the workforce through the main employee
-indicators.
+Provides an overview of the workforce through employee count, active employees, attrition count, attrition rate, and average age.
 
 ### 2. Employee Attrition
 
-Highlights employee departures and provides an overview of attrition
-within the organisation.
+Highlights employee departures and provides insights into overall workforce attrition.
 
 ### 3. Attrition by Gender
 
-Allows comparison of attrition patterns across gender categories.
+Compares employee attrition between male and female employees.
 
-### 4. Department Analysis
+### 4. Department-wise Attrition
 
-Helps explore workforce and attrition patterns across departments.
+Analyzes employee attrition across departments, including HR, R&D, and Sales.
 
 ### 5. Age Group Analysis
 
-Provides a demographic perspective by examining employee distribution
-across age groups.
+Visualizes employee distribution across different age groups using an interactive age-bin parameter.
 
-### 6. Job Satisfaction
+### 6. Job Satisfaction Analysis
 
-Presents job satisfaction information across job roles to support
-further HR analysis.
+Presents job satisfaction ratings across different job roles.
+
+### 7. Education Field Analysis
+
+Explores employee attrition across education fields, including Life Sciences, Medical, Marketing, and Technical Degree.
+
+### 8. Attrition Rate by Gender and Age Group
+
+Compares attrition patterns between male and female employees across different age groups.
 
 ## Tools and Technologies
 
--   **Tableau Public Desktop** -- dashboard development and data
-    visualisation.
--   **Microsoft Excel** -- data source and spreadsheet handling.
--   **Business Intelligence** -- KPI analysis and reporting.
--   **Data Visualisation** -- presenting HR indicators and trends.
+| Technology | Purpose |
+|---|---|
+| Tableau Public Desktop | Interactive dashboard development and data visualization. |
+| Microsoft Excel | Data source and spreadsheet management. |
+| Tableau Calculated Fields | Creation of calculated metrics and HR indicators. |
+| Tableau Parameters and Filters | Interactive data exploration and dynamic analysis. |
+| Business Intelligence | KPI monitoring and analytical reporting. |
 
 ## Project Structure
 
@@ -164,10 +160,12 @@ tutorial](https://www.youtube.com/watch?v=oTyCZVnNVZA)
 
 ## Author
 
-**Ismail Raguig**\
-Computer Engineering Student \| Business Intelligence & Data Science
+**Ismail Raguig**
 
-GitHub: [Add your GitHub profile URL](https://github.com/)
+Computer Engineering Student | Business Intelligence & Data Science
+
+- **GitHub:** [Ismail7811](https://github.com/Ismail7811)
+- **Project:** HR Analytics Dashboard | Tableau
 
 ## Disclaimer
 

@@ -34,7 +34,8 @@ The dashboard highlights five main HR indicators:
 | Active Employees | 1,233 |
 | Average Age | 37 |
 
-*Note: These values correspond to the dashboard preview with the Education filter set to All. They may change when filters are applied.*  -----------------------------------------------------------------------
+*Note: These values correspond to the dashboard preview with the Education filter set to All. They may change when filters are applied.*
+-----------------------------------------------------------------------
 
 ## Dashboard Preview
 

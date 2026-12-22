@@ -34,12 +34,9 @@ The dashboard highlights five main HR indicators:
 | Active Employees | 1,233 |
 | Average Age | 37 |
 
-*Note: These values correspond to the dashboard preview with the Education filter set to All. They may change when filters are applied.*
-  -----------------------------------------------------------------------
+*Note: These values correspond to the dashboard preview with the Education filter set to All. They may change when filters are applied.*  -----------------------------------------------------------------------
 
 ## Dashboard Preview
-
-The dashboard screenshot is available in the `Screenshots` folder.
 
 ![HR Analytics Dashboard](Screenshots/Dashboard.png)
 
@@ -91,7 +88,7 @@ Compares attrition patterns between male and female employees across different a
 
 ## Project Structure
 
-``` text
+```text
 HR-Analytics-Dashboard/
 ├── Dashboard/
 │   └── HR ANALYTICS DASHBOARD.twbx
@@ -104,19 +101,12 @@ HR-Analytics-Dashboard/
 
 ## Files Description
 
-  -----------------------------------------------------------------------------
-  File or Folder                            Description
-  ----------------------------------------- -----------------------------------
-  `Dashboard/HR ANALYTICS DASHBOARD.twbx`   Packaged Tableau workbook
-                                            containing the dashboard.
-
-  `Data/HR Data.xlsx`                       Excel data source used by the
-                                            project.
-
-  `Screenshots/Dashboard.png`               Static preview image of the
-                                            dashboard.
-
-  `README.md`                               Project documentation.
+| File or Folder | Description |
+|---|---|
+| `Dashboard/HR ANALYTICS DASHBOARD.twbx` | Packaged Tableau workbook containing the dashboard. |
+| `Data/HR Data.xlsx` | Excel data source used by the project. |
+| `Screenshots/Dashboard.png` | Static preview image of the dashboard. |
+| `README.md` | Project documentation. |
   -----------------------------------------------------------------------------
 
 ## How to Access the Dashboard
